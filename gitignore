@@ -1,0 +1,42 @@
+# --- QGIS ---
+*.qgs~
+*.qgz~
+*.qgs.bak
+*.qgz.bak
+*.qgd
+*_attachments.zip
+.qgis*/
+
+# --- GeoPackage / SQLite temporary files (created while QGIS is open) ---
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# --- Shapefile lock files ---
+*.lock
+
+# --- Raster previews / cache ---
+*.aux.xml
+*.ovr
+cache/
+tiles/
+
+# --- Operating system ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors ---
+.vscode/
+.idea/
+
+# --- App (later) ---
+node_modules/
+__pycache__/
+*.pyc
+.env
+build/
+dist/
